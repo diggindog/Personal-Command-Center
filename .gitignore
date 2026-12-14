@@ -1,0 +1,12 @@
+# Private installation configuration and credentials must never be committed.
+/local/
+/private/
+*.local.yaml
+*.local.yml
+*.private.yaml
+*.private.yml
+secrets.yaml
+.env
+.env.*
+.storage/
+node_modules/
