@@ -1,0 +1,127 @@
+title: Personal Command Center
+views:
+  - title: Overview
+    path: overview
+    icon: mdi:view-dashboard-outline
+    type: sections
+    max_columns: 3
+    sections:
+      - type: grid
+        cards:
+          - type: heading
+            heading: Attention
+          - type: custom:personal-command-center-card
+            title: Repairs
+            mode: attention
+            columns: 1
+            entities: []
+          - type: button
+            name: Open Repairs
+            icon: mdi:wrench-outline
+            tap_action:
+              action: navigate
+              navigation_path: /config/repairs
+      - type: grid
+        cards:
+          - type: heading
+            heading: Household
+          - type: custom:personal-command-center-card
+            title: Presence and conditions
+            entities: []
+      - type: grid
+        cards:
+          - type: heading
+            heading: Infrastructure
+          - type: custom:personal-command-center-card
+            title: At a glance
+            entities: []
+  - title: Recap
+    path: recap
+    icon: mdi:calendar-today-outline
+    type: sections
+    max_columns: 3
+    sections:
+      - type: grid
+        column_span: 2
+        cards:
+          - type: custom:personal-command-recap-card
+            title: Daily recap
+            grid_options:
+              columns: full
+            calendars: []
+            household_entities: []
+            chore_entities: []
+            max_events: 8
+            show_calendar_names: true
+      - type: grid
+        cards:
+          - type: heading
+            heading: Attention
+          - type: custom:personal-command-center-card
+            title: Repairs
+            mode: attention
+            columns: 1
+            entities: []
+  - title: Controls
+    path: controls
+    icon: mdi:tune-variant
+    type: sections
+    max_columns: 3
+    sections:
+      - type: grid
+        cards:
+          - type: heading
+            heading: Lights and climate
+          - type: markdown
+            content: Add Tile cards for the lights and thermostats you use most.
+      - type: grid
+        cards:
+          - type: heading
+            heading: Devices
+          - type: markdown
+            content: Add Tile cards for your vacuum, media players, and other devices.
+      - type: grid
+        cards:
+          - type: heading
+            heading: Automations
+          - type: button
+            name: Manage automations
+            icon: mdi:robot-outline
+            tap_action:
+              action: navigate
+              navigation_path: /config/automation/dashboard
+  - title: System
+    path: system
+    icon: mdi:server
+    type: sections
+    max_columns: 3
+    sections:
+      - type: grid
+        cards:
+          - type: heading
+            heading: Home Assistant
+          - type: custom:personal-command-center-card
+            title: System health
+            mode: health
+            columns: 1
+            entities: []
+          - type: button
+            name: Open Repairs
+            icon: mdi:wrench-outline
+            tap_action:
+              action: navigate
+              navigation_path: /config/repairs
+      - type: grid
+        cards:
+          - type: heading
+            heading: Backups and storage
+          - type: custom:personal-command-center-card
+            title: Backup and storage status
+            entities: []
+      - type: grid
+        cards:
+          - type: heading
+            heading: Network
+          - type: custom:personal-command-center-card
+            title: Network readings
+            entities: []
